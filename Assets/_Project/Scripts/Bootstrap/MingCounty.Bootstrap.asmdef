@@ -1,0 +1,19 @@
+{
+    "name": "MingCounty.Bootstrap",
+    "rootNamespace": "MingCounty.Bootstrap",
+    "references": [
+        "MingCounty.Core",
+        "MingCounty.Data",
+        "MingCounty.Gameplay",
+        "MingCounty.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

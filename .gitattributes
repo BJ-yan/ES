@@ -1,0 +1,87 @@
+# Default text handling & LF line endings across macOS / Windows / Linux
+* text=auto eol=lf
+
+# Code & configs
+*.cs text diff=csharp
+*.shader text
+*.cginc text
+*.hlsl text
+*.glsl text
+*.compute text
+*.uss text
+*.uxml text
+*.json text
+*.asmdef text
+*.asmref text
+*.xml text
+*.md text
+*.txt text
+*.csv text
+*.yaml text
+*.yml text
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Unity YAML assets (Force Text serialization)
+*.unity text
+*.prefab text
+*.mat text
+*.asset text
+*.meta text
+*.controller text
+*.anim text
+*.overrideController text
+*.mask text
+*.physicMaterial text
+*.physicsMaterial2D text
+*.lighting text
+*.renderTexture text
+*.giparams text
+*.guiskin text
+*.fontsettings text
+*.mixer text
+*.flare text
+*.cubemap text
+*.playable text
+*.signal text
+*.preset text
+*.spriteatlas text
+*.spriteatlasv2 text
+
+# Binary art / audio / font assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.psb binary
+*.bmp binary
+*.gif binary
+*.exr binary
+*.hdr binary
+*.fbx binary
+*.obj binary
+*.dae binary
+*.3ds binary
+*.blend binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.aif binary
+*.aiff binary
+*.flac binary
+*.ttf binary
+*.otf binary
+*.mp4 binary
+*.mov binary
+*.webm binary
+*.zip binary
+*.7z binary
+*.gz binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.a binary
+*.bundle binary
