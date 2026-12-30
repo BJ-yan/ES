@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.1",
+  "sceneId": "preset_c_empty_world",
+  "displayName": "预设 C · 空世界",
+  "description": "0 户、0 房、0 农田、县库 500 银钱，便于从零手动接纳流民、建房投粮与框选开田验证（AC-07）。",
+  "randomSeed": 13680303,
+  "enabledSystems": {
+    "resident": true,
+    "agriculture": true,
+    "finance": true
+  },
+  "timeSettings": {
+    "startYear": 1,
+    "startMonth": 1,
+    "startDay": 1,
+    "daysPerMonth": 30,
+    "monthsPerYear": 12,
+    "secondsPerGameDayAt1x": 2.0,
+    "defaultTimeScale": 0.0
+  },
+  "camera": {
+    "fov": 35.0,
+    "pitchAngle": 45.0,
+    "yawAngle": 0.0,
+    "defaultDistance": 40.0,
+    "minDistance": 15.0,
+    "maxDistance": 80.0,
+    "initialFocus": { "x": 0.0, "y": 0.0, "z": 0.0 },
+    "boundsMin": { "x": -50.0, "z": -50.0 },
+    "boundsMax": { "x": 50.0, "z": 50.0 }
+  },
+  "terrain": {
+    "groundPrefabKey": "env_ground_jiangnan_flat",
+    "cellSizeMeters": 4.0,
+    "minGridX": -12,
+    "maxGridX": 12,
+    "minGridZ": -12,
+    "maxGridZ": 12,
+    "sizeX": 100.0,
+    "sizeZ": 100.0,
+    "staticProps": [
+      {
+        "objectId": "landmark_yamen_lv0",
+        "prefabKey": "bld_yamen_lv0",
+        "gridX": -1,
+        "gridZ": 2,
+        "widthCells": 2,
+        "heightCells": 2,
+        "occupiesGrid": true,
+        "position": { "x": -2.0, "y": 0.0, "z": 10.0 },
+        "rotationY": 180.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_canal_01",
+        "prefabKey": "env_water_canal_strip",
+        "gridX": -5,
+        "gridZ": -5,
+        "widthCells": 10,
+        "heightCells": 2,
+        "occupiesGrid": true,
+        "position": { "x": -2.0, "y": 0.0, "z": -18.0 },
+        "rotationY": 0.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      }
+    ]
+  },
+  "finance": {
+    "initialCountyCoin": 500.0,
+    "allowCountyDebt": false
+  },
+  "houses": [],
+  "agriculture": {
+    "farmRentRate": 0.30,
+    "plots": []
+  },
+  "households": []
+}

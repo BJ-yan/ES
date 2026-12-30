@@ -89,34 +89,28 @@ namespace MingCounty.Tests.EditMode
         }
 
         [Test]
-        public void ProjectScenes_AllExpectedScenesExist_AndBuildSettingsAreConfigured()
+        public void ProjectScenes_SingleActiveSceneOnly_AndBuildSettingsAreConfigured()
         {
-            string[] expectedScenePaths =
-            {
-                "Assets/_Project/Scenes/Bootstrap.unity",
-                "Assets/_Project/Scenes/MainMenu.unity",
-                "Assets/_Project/Scenes/CountyGameplay.unity",
-                "Assets/_Project/Scenes/Sandbox_ArtTest.unity"
-            };
+            const string activeScenePath = "Assets/_Project/Scenes/Sandbox_SystemTest.unity";
 
-            foreach (var path in expectedScenePaths)
-            {
-                Assert.That(File.Exists(path), Is.True, $"Missing scene file: {path}");
-                var sceneAsset = AssetDatabase.LoadAssetAtPath<SceneAsset>(path);
-                Assert.That(sceneAsset, Is.Not.Null, $"Failed to load SceneAsset: {path}");
-            }
+            var allUnityScenes = Directory.GetFiles("Assets/_Project/Scenes", "*.unity", SearchOption.AllDirectories)
+                .Select(p => p.Replace("\\", "/"))
+                .OrderBy(p => p, StringComparer.Ordinal)
+                .ToArray();
+
+            Assert.That(allUnityScenes, Is.EqualTo(new[] { activeScenePath }),
+                "R1 单场景管理纪律：Assets/_Project/Scenes/ 下当前仅允许保留唯一的系统测试场景，禁止堆积未使用的空壳占位场景。");
+
+            var sceneAsset = AssetDatabase.LoadAssetAtPath<SceneAsset>(activeScenePath);
+            Assert.That(sceneAsset, Is.Not.Null, $"Failed to load SceneAsset: {activeScenePath}");
 
             var enabledBuildScenes = EditorBuildSettings.scenes
                 .Where(s => s.enabled)
                 .Select(s => s.path)
                 .ToArray();
 
-            Assert.That(enabledBuildScenes, Is.EqualTo(new[]
-            {
-                "Assets/_Project/Scenes/Bootstrap.unity",
-                "Assets/_Project/Scenes/MainMenu.unity",
-                "Assets/_Project/Scenes/CountyGameplay.unity"
-            }));
+            Assert.That(EditorBuildSettings.scenes.Length, Is.EqualTo(1));
+            Assert.That(enabledBuildScenes, Is.EqualTo(new[] { activeScenePath }));
         }
 
         [Test]

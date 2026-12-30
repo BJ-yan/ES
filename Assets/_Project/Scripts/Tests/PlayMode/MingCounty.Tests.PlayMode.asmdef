@@ -8,7 +8,8 @@
         "MingCounty.Data",
         "MingCounty.Gameplay",
         "MingCounty.UI",
-        "MingCounty.Bootstrap"
+        "MingCounty.Bootstrap",
+        "UnityEngine.UI"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

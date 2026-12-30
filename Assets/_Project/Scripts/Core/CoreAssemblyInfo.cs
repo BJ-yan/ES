@@ -9,7 +9,7 @@ namespace MingCounty.Core
     public static class CoreAssemblyInfo
     {
         public const string AssemblyName = "MingCounty.Core";
-        public const string ArchitectureStage = "R0";
+        public const string ArchitectureStage = "R1";
     }
 
     /// <summary>
@@ -41,6 +41,14 @@ namespace MingCounty.Core
 
             ulong range = (ulong)((long)maxExclusive - minInclusive);
             return (int)((long)(NextUInt64() % range) + minInclusive);
+        }
+
+        /// <summary>
+        /// 返回 [0.0, 1.0) 区间内均匀分布的双精度浮点数。
+        /// </summary>
+        public double NextDouble()
+        {
+            return (NextUInt64() >> 11) * (1.0 / (1UL << 53));
         }
     }
 }

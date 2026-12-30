@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.1",
+  "sceneId": "preset_d_agri_finance",
+  "displayName": "预设 D · 农金联调开局",
+  "description": "2 户有房育龄农户（每户 2 名青壮 Farmer）、1 块 2×2 圩田（满编 4 名农工）、县库 500、收租率 30%，用于验证 AC-09 高租饿民释放工位 vs 低租丰裕繁衍。",
+  "randomSeed": 13680404,
+  "enabledSystems": {
+    "resident": true,
+    "agriculture": true,
+    "finance": true
+  },
+  "timeSettings": {
+    "startYear": 1,
+    "startMonth": 1,
+    "startDay": 1,
+    "daysPerMonth": 30,
+    "monthsPerYear": 12,
+    "secondsPerGameDayAt1x": 2.0,
+    "defaultTimeScale": 0.0
+  },
+  "camera": {
+    "fov": 35.0,
+    "pitchAngle": 45.0,
+    "yawAngle": 0.0,
+    "defaultDistance": 40.0,
+    "minDistance": 15.0,
+    "maxDistance": 80.0,
+    "initialFocus": { "x": 0.0, "y": 0.0, "z": 0.0 },
+    "boundsMin": { "x": -50.0, "z": -50.0 },
+    "boundsMax": { "x": 50.0, "z": 50.0 }
+  },
+  "terrain": {
+    "groundPrefabKey": "env_ground_jiangnan_flat",
+    "cellSizeMeters": 4.0,
+    "minGridX": -12,
+    "maxGridX": 12,
+    "minGridZ": -12,
+    "maxGridZ": 12,
+    "sizeX": 100.0,
+    "sizeZ": 100.0,
+    "staticProps": [
+      {
+        "objectId": "landmark_yamen_lv0",
+        "prefabKey": "bld_yamen_lv0",
+        "gridX": -1,
+        "gridZ": 2,
+        "widthCells": 2,
+        "heightCells": 2,
+        "occupiesGrid": true,
+        "position": { "x": -2.0, "y": 0.0, "z": 10.0 },
+        "rotationY": 180.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_canal_01",
+        "prefabKey": "env_water_canal_strip",
+        "gridX": -5,
+        "gridZ": -5,
+        "widthCells": 10,
+        "heightCells": 2,
+        "occupiesGrid": true,
+        "position": { "x": -2.0, "y": 0.0, "z": -18.0 },
+        "rotationY": 0.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_willow_01",
+        "prefabKey": "env_willow_tree",
+        "gridX": -4,
+        "gridZ": 2,
+        "widthCells": 1,
+        "heightCells": 1,
+        "occupiesGrid": true,
+        "position": { "x": -16.0, "y": 0.0, "z": 8.0 },
+        "rotationY": 25.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_willow_02",
+        "prefabKey": "env_willow_tree",
+        "gridX": 4,
+        "gridZ": 3,
+        "widthCells": 1,
+        "heightCells": 1,
+        "occupiesGrid": true,
+        "position": { "x": 16.0, "y": 0.0, "z": 12.0 },
+        "rotationY": 110.0,
+        "scale": { "x": 1.1, "y": 1.1, "z": 1.1 }
+      }
+    ]
+  },
+  "finance": {
+    "initialCountyCoin": 500.0,
+    "allowCountyDebt": false
+  },
+  "houses": [
+    {
+      "houseId": 1,
+      "prefabKey": "bld_house_thatch_lv1",
+      "gridX": -2,
+      "gridZ": 0,
+      "widthCells": 1,
+      "heightCells": 1,
+      "position": { "x": -8.0, "y": 0.0, "z": 0.0 },
+      "rotationY": 0.0,
+      "residentCapacity": 6,
+      "foodStorageCapacity": 60.0
+    },
+    {
+      "houseId": 2,
+      "prefabKey": "bld_house_thatch_lv1",
+      "gridX": 2,
+      "gridZ": 0,
+      "widthCells": 1,
+      "heightCells": 1,
+      "position": { "x": 8.0, "y": 0.0, "z": 0.0 },
+      "rotationY": 180.0,
+      "residentCapacity": 6,
+      "foodStorageCapacity": 60.0
+    }
+  ],
+  "agriculture": {
+    "farmRentRate": 0.30,
+    "plots": [
+      {
+        "plotId": 1,
+        "tilePrefabKey": "bld_rice_paddy_lv1",
+        "gridX": -1,
+        "gridZ": -3,
+        "widthCells": 2,
+        "heightCells": 2,
+        "position": { "x": -2.0, "y": 0.0, "z": -10.0 },
+        "rotationY": 0.0,
+        "assignedResidentIds": [101, 102, 201, 202]
+      }
+    ]
+  },
+  "households": [
+    {
+      "householdId": 1,
+      "name": "陆氏农户",
+      "houseId": 1,
+      "foodStored": 30.0,
+      "initialCoin": 0.0,
+      "spawnPosition": { "x": -8.0, "y": 0.0, "z": -2.5 },
+      "members": [
+        {
+          "residentId": 101,
+          "name": "陆阿农",
+          "ageYears": 27,
+          "profession": "Farmer",
+          "prefabKey": "unit_resident_farmer"
+        },
+        {
+          "residentId": 102,
+          "name": "陆吴氏",
+          "ageYears": 25,
+          "profession": "Farmer",
+          "prefabKey": "unit_resident_farmer"
+        }
+      ]
+    },
+    {
+      "householdId": 2,
+      "name": "钱氏农户",
+      "houseId": 2,
+      "foodStored": 30.0,
+      "initialCoin": 0.0,
+      "spawnPosition": { "x": 8.0, "y": 0.0, "z": -2.5 },
+      "members": [
+        {
+          "residentId": 201,
+          "name": "钱耕夫",
+          "ageYears": 28,
+          "profession": "Farmer",
+          "prefabKey": "unit_resident_farmer"
+        },
+        {
+          "residentId": 202,
+          "name": "钱赵氏",
+          "ageYears": 26,
+          "profession": "Farmer",
+          "prefabKey": "unit_resident_farmer"
+        }
+      ]
+    }
+  ]
+}

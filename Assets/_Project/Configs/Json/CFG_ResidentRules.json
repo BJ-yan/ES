@@ -1,0 +1,23 @@
+{
+  "daysPerMonth": 30,
+  "monthsPerYear": 12,
+  "secondsPerGameDayAt1x": 2.0,
+  "adultAgeYears": 15,
+  "elderAgeYears": 60,
+  "naturalDeathMinAgeYears": 60,
+  "maxLifespanYears": 80,
+  "elderDailyDeathChance": 0.0005,
+  "starvationGraceDays": 7,
+  "subsequentStarvationLossDays": 3,
+  "birthMinParentAgeYears": 18,
+  "birthMaxParentAgeYears": 45,
+  "birthMinAdultCount": 2,
+  "birthMinFoodReserve": 15.0,
+  "birthCooldownDays": 360,
+  "birthDailyChance": 0.004,
+  "minorDailyFood": 0.5,
+  "adultDailyFood": 1.0,
+  "elderDailyFood": 0.8,
+  "defaultHouseResidentCapacity": 6,
+  "defaultHouseFoodStorageCapacity": 60.0
+}

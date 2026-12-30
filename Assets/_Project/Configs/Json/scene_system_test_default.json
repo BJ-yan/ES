@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "1.1",
+  "sceneId": "preset_a_poor_hamlet",
+  "displayName": "荒废贫困寨子（R1 v1.3.1 统一单位格默认场景）",
+  "description": "基于 4.0m 统一单位格体系的 R1 系统测试场景：含 1 处荒废寨署(2x2)、3 间江南茅屋(各1x1，2入住+1空房)、1 块自定义 2x2 圩田、3 户居民（含 14 岁未成年、64 岁老人、无房流民户），支持一键加载并验证 AC-01 至 AC-11。",
+  "randomSeed": 13680101,
+  "enabledSystems": {
+    "resident": true,
+    "agriculture": true,
+    "finance": true
+  },
+  "timeSettings": {
+    "startYear": 1,
+    "startMonth": 1,
+    "startDay": 1,
+    "daysPerMonth": 30,
+    "monthsPerYear": 12,
+    "secondsPerGameDayAt1x": 2.0,
+    "defaultTimeScale": 0.0
+  },
+  "camera": {
+    "fov": 35.0,
+    "pitchAngle": 45.0,
+    "yawAngle": 0.0,
+    "defaultDistance": 40.0,
+    "minDistance": 15.0,
+    "maxDistance": 80.0,
+    "initialFocus": { "x": 0.0, "y": 0.0, "z": 0.0 },
+    "boundsMin": { "x": -50.0, "z": -50.0 },
+    "boundsMax": { "x": 50.0, "z": 50.0 }
+  },
+  "terrain": {
+    "groundPrefabKey": "env_ground_jiangnan_flat",
+    "cellSizeMeters": 4.0,
+    "minGridX": -12,
+    "maxGridX": 12,
+    "minGridZ": -12,
+    "maxGridZ": 12,
+    "sizeX": 100.0,
+    "sizeZ": 100.0,
+    "staticProps": [
+      {
+        "objectId": "landmark_yamen_lv0",
+        "prefabKey": "bld_yamen_lv0",
+        "gridX": -1,
+        "gridZ": 2,
+        "widthCells": 2,
+        "heightCells": 2,
+        "occupiesGrid": true,
+        "position": { "x": -2.0, "y": 0.0, "z": 10.0 },
+        "rotationY": 180.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_canal_01",
+        "prefabKey": "env_water_canal_strip",
+        "gridX": -5,
+        "gridZ": -5,
+        "widthCells": 10,
+        "heightCells": 2,
+        "occupiesGrid": true,
+        "position": { "x": -2.0, "y": 0.0, "z": -18.0 },
+        "rotationY": 0.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_willow_01",
+        "prefabKey": "env_willow_tree",
+        "gridX": -4,
+        "gridZ": 2,
+        "widthCells": 1,
+        "heightCells": 1,
+        "occupiesGrid": true,
+        "position": { "x": -16.0, "y": 0.0, "z": 8.0 },
+        "rotationY": 25.0,
+        "scale": { "x": 1.0, "y": 1.0, "z": 1.0 }
+      },
+      {
+        "objectId": "env_willow_02",
+        "prefabKey": "env_willow_tree",
+        "gridX": 4,
+        "gridZ": 3,
+        "widthCells": 1,
+        "heightCells": 1,
+        "occupiesGrid": true,
+        "position": { "x": 16.0, "y": 0.0, "z": 12.0 },
+        "rotationY": 110.0,
+        "scale": { "x": 1.1, "y": 1.1, "z": 1.1 }
+      },
+      {
+        "objectId": "env_willow_03",
+        "prefabKey": "env_willow_tree",
+        "gridX": -5,
+        "gridZ": -3,
+        "widthCells": 1,
+        "heightCells": 1,
+        "occupiesGrid": true,
+        "position": { "x": -20.0, "y": 0.0, "z": -12.0 },
+        "rotationY": 200.0,
+        "scale": { "x": 0.9, "y": 0.9, "z": 0.9 }
+      }
+    ]
+  },
+  "finance": {
+    "initialCountyCoin": 500.0,
+    "allowCountyDebt": false
+  },
+  "houses": [
+    {
+      "houseId": 1,
+      "prefabKey": "bld_house_thatch_lv1",
+      "gridX": -2,
+      "gridZ": 0,
+      "widthCells": 1,
+      "heightCells": 1,
+      "position": { "x": -8.0, "y": 0.0, "z": 0.0 },
+      "rotationY": 0.0,
+      "residentCapacity": 6,
+      "foodStorageCapacity": 60.0
+    },
+    {
+      "houseId": 2,
+      "prefabKey": "bld_house_thatch_lv1",
+      "gridX": 2,
+      "gridZ": 0,
+      "widthCells": 1,
+      "heightCells": 1,
+      "position": { "x": 8.0, "y": 0.0, "z": 0.0 },
+      "rotationY": 180.0,
+      "residentCapacity": 6,
+      "foodStorageCapacity": 60.0
+    },
+    {
+      "houseId": 3,
+      "prefabKey": "bld_house_thatch_lv1",
+      "gridX": 4,
+      "gridZ": 0,
+      "widthCells": 1,
+      "heightCells": 1,
+      "position": { "x": 16.0, "y": 0.0, "z": 0.0 },
+      "rotationY": 180.0,
+      "residentCapacity": 6,
+      "foodStorageCapacity": 60.0
+    }
+  ],
+  "agriculture": {
+    "farmRentRate": 0.30,
+    "plots": [
+      {
+        "plotId": 1,
+        "tilePrefabKey": "bld_rice_paddy_lv1",
+        "gridX": -3,
+        "gridZ": -3,
+        "widthCells": 2,
+        "heightCells": 2,
+        "position": { "x": -10.0, "y": 0.0, "z": -10.0 },
+        "rotationY": 0.0,
+        "assignedResidentIds": [101]
+      }
+    ]
+  },
+  "households": [
+    {
+      "householdId": 1,
+      "name": "王氏一户",
+      "houseId": 1,
+      "foodStored": 25.0,
+      "initialCoin": 0.0,
+      "spawnPosition": { "x": -8.0, "y": 0.0, "z": -2.5 },
+      "members": [
+        {
+          "residentId": 101,
+          "name": "王大牛",
+          "ageYears": 32,
+          "profession": "Farmer",
+          "prefabKey": "unit_resident_farmer"
+        },
+        {
+          "residentId": 102,
+          "name": "王陈氏",
+          "ageYears": 29,
+          "profession": "Unassigned",
+          "prefabKey": "unit_resident_unassigned"
+        },
+        {
+          "residentId": 103,
+          "name": "王小宝",
+          "ageYears": 14,
+          "profession": "None",
+          "prefabKey": "unit_resident_minor"
+        }
+      ]
+    },
+    {
+      "householdId": 2,
+      "name": "李氏一户",
+      "houseId": 2,
+      "foodStored": 12.0,
+      "initialCoin": 0.0,
+      "spawnPosition": { "x": 8.0, "y": 0.0, "z": -2.5 },
+      "members": [
+        {
+          "residentId": 201,
+          "name": "李老汉",
+          "ageYears": 64,
+          "profession": "Unassigned",
+          "prefabKey": "unit_resident_elder"
+        },
+        {
+          "residentId": 202,
+          "name": "李二柱",
+          "ageYears": 26,
+          "profession": "Unassigned",
+          "prefabKey": "unit_resident_unassigned"
+        },
+        {
+          "residentId": 203,
+          "name": "李小丫",
+          "ageYears": 6,
+          "profession": "None",
+          "prefabKey": "unit_resident_minor"
+        }
+      ]
+    },
+    {
+      "householdId": 3,
+      "name": "周氏流民",
+      "houseId": -1,
+      "foodStored": 0.0,
+      "initialCoin": 0.0,
+      "spawnPosition": { "x": 2.0, "y": 0.0, "z": -6.0 },
+      "members": [
+        {
+          "residentId": 301,
+          "name": "周流民",
+          "ageYears": 35,
+          "profession": "Unassigned",
+          "prefabKey": "unit_resident_unassigned"
+        },
+        {
+          "residentId": 302,
+          "name": "周氏妇",
+          "ageYears": 30,
+          "profession": "Unassigned",
+          "prefabKey": "unit_resident_unassigned"
+        }
+      ]
+    }
+  ]
+}

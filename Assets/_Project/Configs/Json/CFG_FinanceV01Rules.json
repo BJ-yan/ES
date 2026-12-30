@@ -1,0 +1,7 @@
+{
+  "currencyDisplayName": "银钱",
+  "initialCountyCoin": 500.0,
+  "initialHouseholdCoin": 0.0,
+  "allowCountyDebt": false,
+  "maxLedgerEntries": 2000
+}

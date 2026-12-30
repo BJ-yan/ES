@@ -1,0 +1,23 @@
+{
+  "fov": 35.0,
+  "defaultPitchAngle": 45.0,
+  "minPitchAngle": 38.0,
+  "maxPitchAngle": 54.0,
+  "defaultYawAngle": 0.0,
+  "allowYawRotation": false,
+  "defaultDistance": 40.0,
+  "minDistance": 15.0,
+  "maxDistance": 80.0,
+  "panSpeed": 28.0,
+  "dragPanSensitivity": 0.06,
+  "zoomSpeed": 6.0,
+  "keyRotateSpeed": 90.0,
+  "dragRotateSensitivity": 0.25,
+  "moveDamping": 12.0,
+  "zoomDamping": 12.0,
+  "rotateDamping": 14.0,
+  "boundsMinX": -50.0,
+  "boundsMinZ": -50.0,
+  "boundsMaxX": 50.0,
+  "boundsMaxZ": 50.0
+}

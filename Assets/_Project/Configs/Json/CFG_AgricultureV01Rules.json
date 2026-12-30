@@ -1,0 +1,17 @@
+{
+  "cellSizeMeters": 4.0,
+  "minWidthCells": 1,
+  "maxWidthCells": 6,
+  "minHeightCells": 1,
+  "maxHeightCells": 6,
+  "costPerCellCoin": 20.0,
+  "maxWorkersPerCell": 1,
+  "harvestCycleDays": 30,
+  "grainPerWorkerPerHarvest": 60.0,
+  "adultEfficiency": 1.0,
+  "elderEfficiency": 0.5,
+  "defaultFarmRentRate": 0.30,
+  "minFarmRentRate": 0.0,
+  "maxFarmRentRate": 0.90,
+  "rentGrainToCoinRate": 1.0
+}

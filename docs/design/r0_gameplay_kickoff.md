@@ -42,7 +42,9 @@
 - 后续所有需求严格归为两类：
   1. **新增一个系统**（Add System，如 R1 居民系统、后续农业/建筑/官差/市场系统等）；
   2. **升级一个系统**（Upgrade System，如 居民系统 v1 → v2）。
-- **当前 R1 迭代目标**：**新增「居民系统 v1」**，详见系统策划案：[sys_resident_v1.md](file:///Users/yanbingjing/Documents/ES/ES/docs/design/systems/sys_resident_v1.md)。
+- **测试工作台先行策略（已拍板）**：在核心系统逐项打磨阶段，**暂不制作正式主游戏场景**，优先搭建可挂载多系统的专用 **「系统测试场景」**（含顶部系统功能栏 + 全局时间轴 + 实时状态与事件日志），逐个系统挂载并用时间轴快速验证短/长期时间影响。规范详见：[system_test_scene_spec.md](system_test_scene_spec.md)。
+- **R1 迭代目标（已冻结开发中）**：**搭建系统测试场景底座（含 2.5D 镜头控制与 HD-2D 立片管线）+ 新增「居民系统 v1（完整版）」+ 新增「农业系统 v0.1.1（起步版）」+ 新增「金融系统 v0.1（起步版）」**，详见：[r1_requirements.md](r1_requirements.md)（细化分档：[system_test_scene_spec.md](system_test_scene_spec.md)、[r1_scene_config_and_assets.md](r1_scene_config_and_assets.md)、[sys_resident_v1.md](systems/sys_resident_v1.md)、[sys_agriculture_v0_1.md](systems/sys_agriculture_v0_1.md)、[sys_finance_v0_1.md](systems/sys_finance_v0_1.md)）。
+- **R2 迭代目标（已冻结启动开发）**：**新增抽离「身份系统 v1」+ 新增抽离「基础经济系统 v1（基类+扩展）」+ 升级「时间四季 v1.1 / 居民 v1.1 / 农业行业 v1（5×5 标准单位田·1800粮·方案A超载减产·入冬枯萎）」+ 新增「HD-2D 人物动画与沙盘交互表现 v1」**，详见：[r2_requirements.md](r2_requirements.md)（细化分档：[sys_identity_v1.md](systems/sys_identity_v1.md)、[sys_economy_base_v1.md](systems/sys_economy_base_v1.md)、[sys_agriculture_v1.md](systems/sys_agriculture_v1.md)）。
 
 ---
 

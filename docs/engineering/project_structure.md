@@ -69,11 +69,8 @@ ES/
         │   ├── System/                    # 相机、管理器与全局服务预制体
         │   ├── UI/                        # HUD、面板、弹窗与列表项预制体
         │   └── Units/                     # 单位、巡逻衙役与兵卒预制体
-        ├── Scenes/                        # 标准游戏与联调场景
-        │   ├── Bootstrap.unity            # [Build 0] 启动与全局服务初始化入口
-        │   ├── MainMenu.unity             # [Build 1] 主菜单与读档入口
-        │   ├── CountyGameplay.unity       # [Build 2] 县城主玩法场景（含 2.5D 参考相机与光照）
-        │   └── Sandbox_ArtTest.unity      # [仅开发] 美术风格/光影/建筑比例白盒联调场景
+        ├── Scenes/                        # 场景目录（遵循单场景纪律：R1 阶段仅保留唯一工作台场景）
+        │   └── Sandbox_SystemTest.unity   # [Build 0] R1 唯一活跃场景：数据驱动系统测试工作台与 2.5D 沙盘
         ├── Scripts/                       # C# 源码（按 Asmdef 严格分层）
         │   ├── Bootstrap/                 # MingCounty.Bootstrap（启动入口与依赖装配）
         │   ├── Core/                      # MingCounty.Core（纯 C# 核心模拟层，禁止引用 UnityEngine）
@@ -142,15 +139,12 @@ flowchart TD
 
 ---
 
-## 5. 场景流转与 Build Settings 规范
+## 5. 场景管理与 Build Settings 规范（单场景纪律）
 
-Build Settings 已按如下顺序登记：
+按制作人拍板的**单场景精简纪律**：系统模块化打磨阶段**严禁预建多个空壳占位场景**，当前工程 `Assets/_Project/Scenes/` 与 Build Settings 仅保留唯一活跃场景；待后续正式立项主流程时，再按需逐步新增 `Bootstrap / MainMenu / CountyGameplay`。
 
 | Build Index | 场景路径 | 进包状态 | 职责说明 |
 | --- | --- | --- | --- |
-| `0` | `Assets/_Project/Scenes/Bootstrap.unity` | Enabled | 唯一合法启动入口：初始化配置、存档、音频与全局服务后进入 `MainMenu` |
-| `1` | `Assets/_Project/Scenes/MainMenu.unity` | Enabled | 主菜单：开始新任期、继续读档、设置与退出 |
-| `2` | `Assets/_Project/Scenes/CountyGameplay.unity` | Enabled | 县城主玩法场景：已预置 2.5D 斜俯视参考主相机（`45°` 俯角、`FOV 35`）、暖日光主平行光、URP `Global Volume` 与分层节点 |
-| `3` | `Assets/_Project/Scenes/Sandbox_ArtTest.unity` | Disabled | 美术风格/光影/建筑比例白盒联调场（内置 1.75m 人高、4x4m 地块、8x5x6m 衙署体量参照物，与主玩法光照/后处理同源，不进正式出包） |
+| `0` | `Assets/_Project/Scenes/Sandbox_SystemTest.unity` | Enabled | 当前唯一活跃场景：JSON 数据驱动系统测试工作台 + 固定 45° HD-2D 斜俯视沙盘 + 逻辑层动态格网与框选建田 |
 
-> 工程维护菜单：`MingCounty -> Setup -> Run R0 Project Bootstrap`（对应 `MingCounty.Editor.ProjectSetupTool.RunR0Bootstrap`），可用于在环境重置或白盒验证时幂等检查并修复基础 URP 与场景基线。
+> 工程维护菜单：`MingCounty -> Setup -> Build SystemTest Scene`（重置/重建唯一场景并锁定 Build Settings）、`Build HD2D Prefabs`（美术 PNG 到位后一键热替换 HD-2D 预制体）、`Verify URP Baseline`（仅校验 URP 与 Linear 设置，不创建多余场景）。
